@@ -21,7 +21,8 @@ Kigali's moto-taxi cooperatives are moving to electric bikes. Service history, b
 - **Process:** service check and battery swap of an e-moto at the cooperative garage, plus the daily overdue report for the manager.
 - **Actors:** rider, mechanic, cooperative manager, the EbikeCare system (Oracle).
 - **Modeling tool:** diagrams.net (draw.io), BPMN with swimlanes.
-- **Published diagram:** open [docs/business_process/EbikeCare_BPMN.drawio](docs/business_process/EbikeCare_BPMN.drawio) in draw.io (link that opens it directly: [docs/business_process/bpmn_link.txt](docs/business_process/bpmn_link.txt)); picture: [docs/business_process/business_process_diagram.png](docs/business_process/business_process_diagram.png)
+- **Published diagram (public draw.io viewer, no login):** [open the BPMN](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=EbikeCare_BPMN.drawio#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FAxello47%2Faxel_29273_ebikeCare%2Fmain%2Fdocs%2Fbusiness_process%2FEbikeCare_BPMN.drawio)
+- **Editable source:** [docs/business_process/EbikeCare_BPMN.drawio](docs/business_process/EbikeCare_BPMN.drawio), picture: [business_process_diagram.png](docs/business_process/business_process_diagram.png)
 - **Explanation:** [docs/business_process/business_process_explanation.pdf](docs/business_process/business_process_explanation.pdf)
 - **Diagram PDF:** [docs/business_process/business_process_diagram.pdf](docs/business_process/business_process_diagram.pdf)
 
