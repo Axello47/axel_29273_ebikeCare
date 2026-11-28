@@ -40,7 +40,7 @@ Axel Shema, ID 29273, INSY 8311, Group C (Wednesday). This file records what is 
 | `09_constraint_tests.png` | PK, UNIQUE, NOT NULL, FK and CHECK violations rejected with Oracle errors, DEFAULT values shown, rolled back |
 | `10_delete_rule_tests.png` | CASCADE (bike 12 children deleted), SET NULL (battery 20 deleted, bike 20 empty battery), NO ACTION (coop delete refused), all rolled back |
 | `11_index_plan.png` | execution plan before (TABLE ACCESS FULL) and after (INDEX RANGE SCAN) creating idx_bike_mileage_km |
-| `12_em_express_home.png` | EM Express home, logged in as axel_admin, container XE / AX_PDB_29273 (21.3) |
+| `12_em_express_home.png` | EM Express home, logged in as axel_admin, container XE / WED_29273_AXEL_EBIKECARE_DB (21.3) |
 | `13_em_express_tablespaces.png` | EM Express Tablespace page: EBIKECARE_DATA 100 MB, EBIKECARE_IDX 50 MB, EBIKECARE_TEMP 50 MB, autoextend on |
 
 ### Research (in `docs/research/`)
