@@ -42,6 +42,8 @@ Kigali's moto-taxi cooperatives are moving to electric bikes. Service history, b
 
 Evidence: `screenshots/02_verify_pdb_user_tablespaces.png`, `screenshots/12_em_express_home.png`, `screenshots/13_em_express_tablespaces.png`.
 
+> **Note on the datafile folder:** the PDB was renamed from `ax_pdb_29273` to `wed_29273_axel_ebikecare_db` after creation (`ALTER PLUGGABLE DATABASE ... RENAME GLOBAL_NAME`). Oracle renames the PDB but not its datafile directory, so EM Express (screenshot 13) still lists the tablespace files under `.../ORADATA/XE/AX_PDB_29273/`. This is cosmetic: the PDB name, service name, connections and scripts all use `wed_29273_axel_ebikecare_db`.
+
 ## Phase IV – Tables, data loading and validation
 - Final ERD: [docs/design/erd.png](docs/design/erd.png) (source: `docs/design/EbikeCare_ERD.drawio`, page 2)
 - DDL: `database/ddl/01_create_tables.sql`, `02_constraints.sql`, `03_indexes.sql`, `04_views.sql`
