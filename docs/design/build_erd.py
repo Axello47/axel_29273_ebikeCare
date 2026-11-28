@@ -120,7 +120,7 @@ def page(kind):
                      f'<mxGeometry x="{x}" y="{y}" width="{w}" height="{h}" as="geometry"/></mxCell>')
         return i
 
-    title = ("Physical ERD (Phase IV): EbikeCare, Oracle schema axel_admin in ax_pdb_29273" if phys
+    title = ("Physical ERD (Phase IV): EbikeCare, Oracle schema axel_admin in wed_29273_axel_ebikecare_db" if phys
              else "Logical ERD (Phase II): EbikeCare")
     cell(title, "text;html=1;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;", 40, 10, 900, 40)
     cell("Axel Shema, 29273, INSY 8311 Group C. " + ("Tables, types and constraints as created in 01_create_tables.sql."

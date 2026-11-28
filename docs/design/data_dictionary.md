@@ -1,6 +1,6 @@
 # Data dictionary (Phase IV, final tables)
 
-Oracle PDB `ax_pdb_29273`, schema `axel_admin`. All keys are identity columns (Oracle makes the numbers). Every constraint is named and ENABLED/VALIDATED.
+Oracle PDB `wed_29273_axel_ebikecare_db`, schema `axel_admin`. All keys are identity columns (Oracle makes the numbers). Every constraint is named and ENABLED/VALIDATED.
 
 ## COOPERATIVE
 Why: a moto-taxi cooperative owns bikes and has riders. Stored once so the name and district are not repeated on every bike (3NF).

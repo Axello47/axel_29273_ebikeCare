@@ -1,5 +1,5 @@
 -- Name: Axel Shema | ID: 29273 | Group: C (Wednesday) | Project: EbikeCare
--- run as axel_admin in ax_pdb_29273
+-- run as axel_admin in wed_29273_axel_ebikecare_db
 
 create table cooperative (
   coop_id    number generated always as identity,

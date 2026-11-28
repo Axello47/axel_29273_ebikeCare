@@ -5,7 +5,7 @@ https://github.com/Axello47/e-bikerwanda
 
 Live (read-only snapshot): https://e-bikerwanda.vercel.app
 
-It runs on top of `ax_pdb_29273` with Flask and python-oracledb. The app does not hold business rules; it calls the PL/SQL in this repo:
+It runs on top of `wed_29273_axel_ebikecare_db` with Flask and python-oracledb. The app does not hold business rules; it calls the PL/SQL in this repo:
 
 | Screen | PL/SQL it uses |
 |---|---|

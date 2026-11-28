@@ -627,7 +627,7 @@ text(s, 0.75, 6.35, 7.4, 0.5, [[("e-bikerwanda.vercel.app", {"color": VIOLET, "f
                                ("   map of Kigali · fleet · analytics · audit log", {})]], size=13, color=INK3)
 
 # 17. proof
-s = new_slide("Tested on the real database", "Each proof script ran in SQL*Plus on ax_pdb_29273",
+s = new_slide("Tested on the real database", "Each proof script ran in SQL*Plus on wed_29273_axel_ebikecare_db",
               notes="All screenshots are in the screenshots folder of the repo. Point at two or three, not all eight.")
 proofs = [("01_tables_constraints.png", "tables + constraints"), ("04a_cursor_overdue.png", "cursor"),
           ("04b_functions_log_service.png", "functions + procedure"), ("05_exceptions.png", "exceptions"),

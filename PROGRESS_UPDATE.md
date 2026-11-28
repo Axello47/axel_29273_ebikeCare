@@ -4,7 +4,7 @@ Axel Shema, ID 29273, INSY 8311, Group C (Wednesday). This file records what is 
 
 ## What is done
 
-### Oracle (project PDB `ax_pdb_29273`, user `axel_admin`)
+### Oracle (project PDB `wed_29273_axel_ebikecare_db`, user `axel_admin`)
 | Item | Status | Script |
 |---|---|---|
 | User axel_admin with DBA role | done | `database/setup/02_create_user.sql` |
@@ -29,7 +29,7 @@ Axel Shema, ID 29273, INSY 8311, Group C (Wednesday). This file records what is 
 | File | Shows |
 |---|---|
 | `01_tables_constraints.png` | 10 tables, constraints ENABLED/VALIDATED, indexes, PDB name and date |
-| `02_user_tablespaces.png` | axel_admin defaults, tablespace sizes/autoextend/max, archive log mode |
+| `02_verify_pdb_user_tablespaces.png` | 05_verify.sql: PDB open, axel_admin defaults, tablespace sizes/autoextend/max, ARCHIVELOG, EM port 5573 |
 | `03_package_triggers_rowcounts.png` | package, body, triggers and views VALID, row counts per table |
 | `04a_cursor_overdue.png` | cursor loop listing overdue bikes and the total |
 | `04b_functions_log_service.png` | functions, log_service before and after |
@@ -73,9 +73,9 @@ Axel Shema, ID 29273, INSY 8311, Group C (Wednesday). This file records what is 
 ## Things to know
 - Battery table got two extra columns (chemistry, resistance_mohm) after the first version; `01_create_tables.sql` already includes them, the live table was altered.
 - Oracle XE listener bug: `local_listener=LISTENER_XE` has no tnsnames.ora entry, so the XE service stops registering after a restart. Temporary fix: as SYS, `alter system register;`. Permanent fix: add a tnsnames.ora entry for LISTENER_XE.
-- Other PDBs on the server (do not touch): XEPDB1, AX_TO_DELETE_PDB_29273. Other users in ax_pdb_29273: AXEL_PLSQLAUCA_29273, AX_ASSIGN4_29273, PLSQL_USER.
+- Other PDBs on the server (do not touch): XEPDB1, AX_TO_DELETE_PDB_29273. Other users in wed_29273_axel_ebikecare_db: AXEL_PLSQLAUCA_29273, AX_ASSIGN4_29273, PLSQL_USER.
 - SQL files must be saved ASCII or UTF-8 without BOM when piped through PowerShell, or the first line is ignored.
-- Connect: `sqlplus axel_admin/<password>@localhost:1521/ax_pdb_29273`. The SYS password is private and not stored anywhere.
+- Connect: `sqlplus axel_admin/<password>@localhost:1521/wed_29273_axel_ebikecare_db`. The SYS password is private and not stored anywhere.
 - Proof screenshots were taken with a PowerShell script that opens a cmd window per proof SQL file and captures that window only; the password is not shown on screen. Running the proofs changes data a little (log_service adds a job to bike 5 and an audit row).
 
 ## Working rules (from Axel)

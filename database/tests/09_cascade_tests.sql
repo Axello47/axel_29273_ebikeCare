@@ -1,7 +1,7 @@
 -- Name: Axel Shema | ID: 29273 | Group: C (Wednesday) | Project: EbikeCare
 set linesize 110 pagesize 40 serveroutput on
 set echo on
-prompt ==== EbikeCare | Axel Shema 29273 | proof 10: delete rules (CASCADE, SET NULL, NO ACTION)
+prompt ==== EbikeCare | Axel Shema 29273 | 09_cascade_tests: delete rules (CASCADE, SET NULL, NO ACTION)
 show user
 select sys_context('userenv','con_name') as pdb, to_char(sysdate,'YYYY-MM-DD HH24:MI') as now from dual;
 set feedback off

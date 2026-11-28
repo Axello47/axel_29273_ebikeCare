@@ -8,5 +8,5 @@ begin ebike_pkg.log_service(999, 1, 100); exception when others then dbms_output
 /
 begin ebike_pkg.log_service(5, 1, 10); exception when others then dbms_output.put_line('bad mileage   -> ' || sqlerrm); end;
 /
-begin ebike_pkg.battery_health_score(999); exception when others then dbms_output.put_line('unknown battery -> ' || sqlerrm); end;
+declare v number; begin v := ebike_pkg.battery_health_score(999); exception when others then dbms_output.put_line('unknown battery -> ' || sqlerrm); end;
 /

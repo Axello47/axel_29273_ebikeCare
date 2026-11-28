@@ -1,7 +1,7 @@
 -- Name: Axel Shema | ID: 29273 | Group: C (Wednesday) | Project: EbikeCare
 -- staging table, everything is text so no row gets rejected
 -- load it with SQL*Loader:
---   sqlldr userid=axel_admin@localhost:1521/ax_pdb_29273 control=database\dml\05_staging.ctl skip=1
+--   sqlldr userid=axel_admin@localhost:1521/wed_29273_axel_ebikecare_db control=database\dml\05_staging.ctl skip=1
 
 drop table stg_ev purge;
 

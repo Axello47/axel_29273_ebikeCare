@@ -1,5 +1,5 @@
 -- Name: Axel Shema | ID: 29273 | Group: C (Wednesday) | Project: EbikeCare
--- run as SYS inside ax_pdb_29273
+-- run as SYS inside wed_29273_axel_ebikecare_db
 
 create tablespace ebikecare_data
   datafile 'C:\APP\MACAX\PRODUCT\21C\ORADATA\XE\AX_PDB_29273\ebikecare_data01.dbf' size 100M
