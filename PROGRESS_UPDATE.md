@@ -62,10 +62,13 @@ Axel Shema, ID 29273, INSY 8311, Group C (Wednesday). This file records what is 
 - `data_dictionary.md`: every column with type, null, constraint and why; referential actions table; foreign key decision table; index and view justification.
 - `database/ddl/03_indexes.sql`: extra indexes (mileage, function-based on serial_no).
 
+### ERD and presentation
+- `docs/design/EbikeCare_ERD.drawio`: page 1 Logical ERD (Phase II), page 2 Physical ERD (Phase IV) with types, constraints and delete rules. Built by `docs/design/build_erd.py` from the DDL; `erd_link.txt` opens it straight in draw.io.
+- `docs/presentation/EbikeCare_Presentation.pptx`: 20 slides, Morph transitions, real code per class topic, speaker notes. Built by `docs/presentation/build_deck.py`.
+
 ## Not done yet
-- ERDs: Phase II logical ERD and Phase IV final ERD (draw.io; a `.drawio` layout can be generated). Phase I process diagram is drawn by Axel in draw.io.
-- Presentation, GitHub push (Axel pushes and sends the emails).
-- The presentation design. App screenshots for `innovation/ebikecare_web/screenshots/` still to take after the design review.
+- Phase I process diagram (Axel, draw.io). Export ERD pages to PNG from draw.io if the report needs images.
+- Emails to the instructor (Axel).
 
 ## Things to know
 - Battery table got two extra columns (chemistry, resistance_mohm) after the first version; `01_create_tables.sql` already includes them, the live table was altered.
