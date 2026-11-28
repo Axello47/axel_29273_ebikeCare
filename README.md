@@ -20,8 +20,11 @@ Since January 2025, only electric motorbikes are registered for public transport
 ## Data source
 EV Battery Degradation and Telemetry dataset (Hugging Face, `Jayan12321/ev-battery-health-telemetry`), 4,500+ records, listed as CC0. To be verified and mapped onto bikes and batteries in Phase II. Link: https://huggingface.co/datasets/Jayan12321/ev-battery-health-telemetry
 
-## Innovation (planned)
-**Option:** User interface. **Tool:** Python (Streamlit or Flask) connected to Oracle. A mechanic records a service in the app and the app calls the PL/SQL procedure `log_service`. Business rules stay in PL/SQL.
+## Innovation
+**Option:** User interface. Flask web app on Oracle: map of Kigali with the bikes, fleet table, analytics, activity. Logging a service or swapping a battery calls `ebike_pkg`; business rules stay in PL/SQL.
+- Code: https://github.com/Axello47/e-bikerwanda
+- Live snapshot: https://e-bikerwanda.vercel.app
+- Summary and screenshots: `innovation/`
 
 ## Planned tables
 `COOPERATIVE`, `RIDER`, `BIKE`, `BATTERY`, `TRIP_LOG`, `SERVICE_TYPE`, `MAINTENANCE_JOB`, `PART_USED`, `INSPECTION`, `AUDIT_LOG`
@@ -36,10 +39,18 @@ EV Battery Degradation and Telemetry dataset (Hugging Face, `Jayan12321/ev-batte
 
 ## Repository structure
 ```
-docs/research/   research log
-docs/proposal/   2-page proposal
+database/setup/      user and tablespaces
+database/ddl/        tables, indexes, views
+database/dml/        staging load, cleaning, inserts
+database/plsql/      triggers and ebike_pkg
+database/tests/      tests and proof scripts
+docs/research/       research log
+docs/proposal/       2-page proposal
+docs/design/         normalization, data dictionary
 docs/presentation/   slides
-data/            dataset notes and raw files
+data/                dataset notes and raw files
+innovation/          web app summary and screenshots
+screenshots/         proof screenshots
 ```
 
 ## References
