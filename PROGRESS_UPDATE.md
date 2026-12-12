@@ -15,10 +15,10 @@ Axel Shema, ID 29273, INSY 8311, Group C (Wednesday). This file records what is 
 | Real data: dataset CSV into staging table `stg_ev` with SQL*Loader (4,500 rows) | done | `database/dml/05_staging_load.sql`, `05_staging.ctl` |
 | Cleaning: trim, upper case, text to number, duplicate and blank check (all counts were 0), result in `stg_ev_clean` (4,500 rows) | done | `database/dml/06_clean.sql` |
 | Load into tables, parents first: 300 batteries, 250 bikes, 100 riders, 300 trips, 62 services, 31 parts, 83 inspections | done | `database/dml/07_load_tables.sql` |
-| 3 triggers: block critical battery (-20001), block double booking (-20004), audit bike changes | done | `database/plsql/03_triggers.sql` |
-| Package `ebike_pkg`: battery_health_score, next_service_due, log_service (savepoint, commit), assign_battery, record_trip, list_overdue(p_max) with cursor | done | `database/plsql/04_ebike_pkg.sql` |
+| 3 triggers: block critical battery (-20001), block double booking (-20004), audit bike changes | done | `plsql/triggers/00_business_triggers.sql` |
+| Package `ebike_pkg`: battery_health_score, next_service_due, log_service (savepoint, commit), assign_battery, record_trip, list_overdue(p_max) with cursor | done | `plsql/packages/ebike_pkg.sql` |
 | Exceptions: unknown bike (-20002), invalid mileage (-20003), unknown battery (-20005) | done | in the package |
-| Proof scripts used for the screenshots | done | `database/tests/proof/p*.sql`, plus `database/tests/05_tests.sql` |
+| Proof scripts used for the screenshots | done | `tests/proof/p*.sql`, plus `tests/05_tests.sql` |
 
 ### Data
 - Raw file untouched: `data/raw/ev_battery_health_telemetry.csv` (Hugging Face, CC0, 4,500 rows). Card with quality counts: `data/dataset_card.md`.

@@ -3,7 +3,7 @@
 -- name rule: group_studentid_firstname_project_db  ->  wed_29273_axel_ebikecare_db
 
 create pluggable database wed_29273_axel_ebikecare_db
-  admin user pdbadmin identified by axel
+  admin user pdbadmin identified by "&pdbadmin_password"
   file_name_convert = ('C:\APP\MACAX\PRODUCT\21C\ORADATA\XE\PDBSEED\',
                        'C:\APP\MACAX\PRODUCT\21C\ORADATA\XE\AX_PDB_29273\');
 
