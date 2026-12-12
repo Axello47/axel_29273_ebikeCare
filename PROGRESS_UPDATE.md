@@ -47,7 +47,7 @@ Axel Shema, ID 29273, INSY 8311, Group C (Wednesday). This file records what is 
 - `research_log.md`: 8 sources found and read with Firecrawl via Composio (2 papers, 3 Rwanda articles, Geotab as existing system, the dataset, Oracle trigger docs), each with key finding and gap. All 8 sources checked on their pages; source 2 is the Wang et al. (2025) review (the first candidate could only be partly read and was replaced).
 
 ### Proposal (in `docs/proposal/`)
-- `EbikeCare_Phase0_Proposal.docx` (+ PDF copy): 2 pages, Times New Roman 12 pt, headings 13-16 bold, 1.15 spacing, justified, APA references from the research log. Plain casual wording on purpose (no AI-sounding phrases). The claim "since January 2025 only electric motorbikes are registered for public transport" from the first handoff was left out because no source read so far confirms it.
+- `EbikeCare_Phase0_Proposal.docx` (+ PDF copy): 2 pages, Times New Roman 12 pt, headings 13-16 bold, 1.15 spacing, justified, APA references from the research log. Plain casual wording. The claim "since January 2025 only electric motorbikes are registered for public transport" was left out because no source read so far confirms it.
 
 ### Innovation app (own repo `GitHub\e-bikerwanda`, github.com/Axello47/e-bikerwanda; this repo keeps `innovation/README.md` + screenshots)
 - Flask + python-oracledb web app on the live database: Map (real OpenStreetMap Kigali roads, bikes colored by battery health, moving along roads), Fleet table, Analytics (SVG charts), Activity (audit log, recent services, live output of the `list_overdue` cursor). Bike panel logs services and swaps batteries through `ebike_pkg`; Oracle errors (ORA-20001 trigger, ORA-20003 mileage) are shown to the user.
